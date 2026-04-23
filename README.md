@@ -20,6 +20,9 @@ Run the Python script to start the background scanner. Make sure you have screen
 ## Important Note for Non-English YouTube Users
 If your YouTube interface is not set to English, the default screenshots in the `ad-screenshots` folder may not work. You may need to replace them with your own screenshots of the "Skip Ad" buttons in your language. Additionally, you can add more screenshots to improve detection accuracy for different button styles.
 
+## License
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
+
 ```
 GNU General Public License v3.0
 Copyright (c) 2026 Cryptix
